@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WaveIn Video Call</title>
+</head>
+
+<body>
+
+<div class="header">
+  ✨ WaveIn ✨
+</div>
+
+<div class="room">
+  <p id="roomStatus"></p>
+    <input
+        type="text"
+        id="roomId"
+        placeholder="Room ID">
+        
+    <button onclick="joinRoom()">
+        Join
+    </button>
+</div>
+
+<div class="video-container">
+
+    <video
+        id="remoteVideo"
+        autoplay
+        playsinline>
+    </video>
+
+    <video
+        id="localVideo"
+        autoplay
+        muted
+        playsinline>
+    </video>
+
+</div>
+
+<div class="controls">
+
+    <button
+        class="start"
+        onclick="startCamera()">
+        Start
+    </button>
+
+    <button
+        class="stop"
+        onclick="stopCamera()">
+        Camera ON
+    </button>
+
+    <button
+        class="mic"
+        onclick="toggleMic()">
+        Mic ON
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
